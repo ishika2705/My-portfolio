@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480" role="img" aria-label="Developer illustration">
+	<defs>
+		<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#4f46e5"/>
+			<stop offset="1" stop-color="#22d3ee"/>
+		</linearGradient>
+	</defs>
+	<rect width="640" height="480" fill="#0f1220"/>
+	<g opacity="0.25">
+		<circle cx="540" cy="80" r="140" fill="url(#g)"/>
+		<circle cx="100" cy="420" r="180" fill="url(#g)"/>
+	</g>
+	<g transform="translate(120,120)">
+		<rect x="0" y="0" width="400" height="260" rx="16" fill="#0b0e18" stroke="#1f2330"/>
+		<rect x="16" y="24" width="368" height="24" rx="6" fill="#141827" />
+		<rect x="16" y="72" width="280" height="12" rx="6" fill="#1c2133" />
+		<rect x="16" y="96" width="320" height="12" rx="6" fill="#1c2133" />
+		<rect x="16" y="120" width="240" height="12" rx="6" fill="#1c2133" />
+		<rect x="16" y="168" width="160" height="28" rx="8" fill="url(#g)" />
+		<rect x="184" y="168" width="120" height="28" rx="8" fill="#151a2a" stroke="#1f2330" />
+	</g>
+</svg>
+
+
